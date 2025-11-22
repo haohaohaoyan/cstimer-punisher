@@ -1,0 +1,5 @@
+.popup {
+    position: fixed;
+    padding: 20px;
+    z-index: 1000;
+}

@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "csTimer Punisher",
+    "version": "1.0",
+    "description": "Makes it really obvious to everyone around you whenever you delete a solve, get a DNF, or a +2 in csTimer.",
+    "icons": {
+        "32": "icon_32.png",
+        "64": "icon_32.png"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://cstimer.net/",
+                "https://cstimer.org/",
+                "https://cubingtimer.com/"
+            ],
+            "js": ["execute.js"],
+            "css": ["boxes.css"]
+        }
+    ]
+}
